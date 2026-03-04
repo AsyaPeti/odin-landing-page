@@ -1,1 +1,1 @@
-# odin-landing-page
+The goal of this project is to practice HTML and CSS skills, with a particular emphasis on Flexbox layout.
