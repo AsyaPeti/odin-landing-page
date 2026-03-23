@@ -81,9 +81,12 @@ button {
   margin-top: 12px;
   padding: 9px 36px;
   background-color: #3882f6;
-  border-style: none;
   border-radius: 8px;
   font-size: 18px;
+}
+
+button.up {
+  border-style: none;
 }
 
 .placeholder-img {
