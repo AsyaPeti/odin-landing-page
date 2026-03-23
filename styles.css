@@ -34,7 +34,7 @@ body {
 
 .logo,
 .hero-main,
-button,
+button a,
 .action-header {
   color: #f9faf8;
   font-weight: 900;
@@ -46,7 +46,7 @@ button,
   margin: 0;
 }
 
-a,
+li a,
 .hero-second,
 .placeholder-img,
 .action-secondary,
