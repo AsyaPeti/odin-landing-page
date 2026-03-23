@@ -34,19 +34,22 @@ body {
 
 .logo,
 .hero-main,
-button {
+button,
+.action-header {
   color: #f9faf8;
   font-weight: 900;
 }
 
-.logo {
+.logo,
+.action-text {
   font-size: 24px;
   margin: 0;
 }
 
 a,
 .hero-second,
-.placeholder-img {
+.placeholder-img,
+.action-secondary {
   font-size: 18px;
   color: #e5e7eb;
 }
@@ -78,15 +81,16 @@ a {
 }
 
 button {
-  margin-top: 12px;
-  padding: 9px 36px;
   background-color: #3882f6;
   border-radius: 8px;
   font-size: 18px;
+  height: 35px;
+  padding: 0px 36px;
 }
 
 button.up {
   border-style: none;
+  margin-top: 12px;
 }
 
 .placeholder-img {
@@ -158,4 +162,22 @@ button.up {
   font-weight: 900;
   margin-left: auto;
   padding-right: 36px;
+}
+
+.action {
+  margin: 100px 200px;
+  padding: 50px 100px;
+  background-color: #3882f6;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+button.down {
+  margin: 0;
+  border: 2px solid #f9faf8;
+  flex: none;
 }
