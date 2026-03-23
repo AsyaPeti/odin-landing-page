@@ -49,7 +49,8 @@ button,
 a,
 .hero-second,
 .placeholder-img,
-.action-secondary {
+.action-secondary,
+.footer {
   font-size: 18px;
   color: #e5e7eb;
 }
@@ -88,7 +89,7 @@ button {
   padding: 0px 36px;
 }
 
-button.up {
+.hero-text button {
   border-style: none;
   margin-top: 12px;
 }
@@ -176,8 +177,15 @@ button.up {
   gap: 18px;
 }
 
-button.down {
+.action button {
   margin: 0;
   border: 2px solid #f9faf8;
   flex: none;
+}
+
+.footer {
+  background-color: #1f2937;
+  padding: 50px 100px;
+  display: flex;
+  justify-content: center;
 }
