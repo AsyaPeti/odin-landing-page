@@ -88,10 +88,12 @@ button {
 
 .placeholder-img {
   width: 500px;
+  height: 225px;
   background-color: hsla(0, 0%, 90%, 35%);
   display: flex;
   justify-content: center;
   align-items: center;
+  flex: none;
 }
 
 .images {
@@ -127,4 +129,30 @@ button {
   text-align: center;
   font-size: 18px;
   color: hsl(215, 14%, 34%);
+}
+
+.quote {
+  background-color: #e5e7eb;
+  padding: 125px 200px 75px;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+}
+
+.quote-inner {
+  max-width: 825px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quote-text {
+  font-size: 36px;
+  font-weight: 300;
+}
+
+.quote-author {
+  font-size: 24px;
+  font-weight: 900;
+  margin-left: auto;
+  padding-right: 36px;
 }
